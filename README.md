@@ -9,6 +9,8 @@ Rendering is delegated to [HyperFrames](https://hyperframes.heygen.com)
 (HTML + GSAP → MP4). Everything that adds editorial value — story selection,
 scripting, claim verification, metadata — lives in `pipeline/`.
 
+Related project: [ReelStyles](https://reelstyles.com/) is my project with HyperFrames style kits for AI coding agents. I use AI agents to build and run it.
+
 ## How it works
 
 ```
